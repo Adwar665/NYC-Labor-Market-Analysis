@@ -30,7 +30,8 @@ The analysis produced the following descriptive statistics:
 - Build a professional technical portfolio.
 
 ## Annual Unemployment Trend
-
+-The chart below illustrates the annual average unemployment
+rate in the New York metropolitan area from 2016 through 2026.
 ![Annual Unemployment Trend](images/annual-unemployment-trend.png)
 
 ## Conclusion
