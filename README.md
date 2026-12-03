@@ -29,5 +29,9 @@ The analysis produced the following descriptive statistics:
 - Practice presenting analytical findings.
 - Build a professional technical portfolio.
 
+## Annual Unemployment Trend
+
+![Annual Unemployment Trend](images/annual-unemployment-trend.png)
+
 ## Conclusion
 This project demonstrates practical experience working with datasets, organizing information, performing calculations, and documenting analytical results.
